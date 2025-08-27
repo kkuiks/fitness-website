@@ -138,7 +138,7 @@ npm start
 
 ## 배포
 
-현재 해당 프로젝트는 [gh-pages](https://pages.github.com/)를 통해 [https://yooooooochan.github.io/fitness-website/](https://yooooooochan.github.io/fitness-website/)에 배포되고 있습니다.
+현재 해당 프로젝트는 [gh-pages](https://pages.github.com/)를 통해 [https://kkuiks.github.io/fitness-website/](https://kkuiks.github.io/fitness-website/)에 배포되고 있습니다.
 
 본 Repository의 Collaborator로 등록된 사용자는 
 ```bash
